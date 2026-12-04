@@ -204,7 +204,17 @@ header{padding-top:24px;padding-bottom:24px}.site-nav a{border-radius:0}.site-na
 .ribbon-opening h1 {font-size:clamp(40px,5vw,72px);letter-spacing:-.045em;margin:0}
 .ribbon-opening .opening-lead {font:400 clamp(18px,2vw,25px)/1.45 Georgia,serif;margin:20px 0}
 .ribbon-opening .actions {gap:24px}
-.ribbon-art {display:block;width:100%;height:auto;filter:drop-shadow(0 7px 5px rgba(109,78,49,.15))}
+.ribbon-art {
+  width:100%;
+  aspect-ratio:480 / 290;
+  background:url("images/folded-ribbon-light.png") center / contain no-repeat;
+  mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 7%,#000 90%,transparent);
+  mask-composite:intersect;
+}
+html[data-theme="dark"] .ribbon-art {background-image:url("images/folded-ribbon-dark.png")}
+@media(prefers-color-scheme:dark) {
+  html:not([data-theme]) .ribbon-art {background-image:url("images/folded-ribbon-dark.png")}
+}
 .ribbon-feature {display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:4%;padding:24px 0;border-bottom:1px solid var(--line)}
 .ribbon-feature h2 {font:400 clamp(32px,4.3vw,62px)/1.06 Georgia,serif;letter-spacing:-.035em;margin:0 0 24px}
 .ribbon-feature img {display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 55%}
