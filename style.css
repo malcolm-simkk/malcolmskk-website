@@ -226,3 +226,20 @@ html[data-theme="dark"] .ribbon-art {background-image:url("images/folded-ribbon-
   .home-highlights li + li {border-inline-start:0;border-top:1px solid var(--line)}
   .ribbon-feature h2 {margin-bottom:12px}
 }
+
+.event-photos {display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:clamp(14px,2vw,28px);align-items:start}
+.event-photos figure {margin:0;min-width:0}
+.event-photos a,.event-photos img {display:block;width:100%;height:auto}
+.event-photos figcaption {margin-top:10px;color:var(--muted);font-size:14px;line-height:1.55}
+@media(min-width:701px) {
+  main:has(.ribbon-opening) {max-width:1280px;margin-top:0;padding-inline:3.8%}
+  .ribbon-opening {grid-template-columns:1fr 1fr;gap:0;padding:12px 1.8%;align-items:center}
+  .ribbon-opening h1 {font-size:clamp(36px,4.8vw,62px);line-height:1.08}
+  .ribbon-opening .actions,.ribbon-feature .text-link {font:400 clamp(15px,1.7vw,21px)/1.5 Georgia,serif}
+  .ribbon-opening + .home-highlights {margin-top:0}
+  .ribbon-feature {grid-template-columns:34% 1fr;gap:2%;padding:2% 0 3%}
+  .ribbon-feature>div {padding-left:5%}
+  .ribbon-feature img {aspect-ratio:2.55;object-position:50% 59%}
+  .ribbon-art {max-width:560px;justify-self:center}
+}
+@media(max-width:700px) {.event-photos {grid-template-columns:1fr;gap:24px}}
