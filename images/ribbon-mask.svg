@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290">
+  <defs>
+    <filter id="soft" x="-25%" y="-35%" width="150%" height="170%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <radialGradient id="shadow">
+      <stop offset="0.45" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="230" cy="237" rx="229" ry="49" fill="url(#shadow)"/>
+  <path d="M9 242 C75 233 119 131 159 136 S144 222 153 228
+           C177 213 211 134 249 140 S240 226 250 241
+           C265 265 302 239 323 180 S366 22 414 28 Q434 27 450 44"
+        fill="none" stroke="white" stroke-width="56" stroke-linecap="round"
+        filter="url(#soft)"/>
+</svg>

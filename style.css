@@ -208,8 +208,10 @@ header{padding-top:24px;padding-bottom:24px}.site-nav a{border-radius:0}.site-na
   width:100%;
   aspect-ratio:480 / 290;
   background:url("images/folded-ribbon-light.png") center / contain no-repeat;
-  mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 7%,#000 90%,transparent);
-  mask-composite:intersect;
+  mask: url("images/ribbon-mask.svg") center / contain no-repeat,
+        linear-gradient(to right, transparent, black 4%, black 94%, transparent) intersect,
+        linear-gradient(to bottom, transparent, black 8%, black 91%, transparent) intersect;
+  mask-composite: intersect;
 }
 html[data-theme="dark"] .ribbon-art {background-image:url("images/folded-ribbon-dark.png")}
 @media(prefers-color-scheme:dark) {
