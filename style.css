@@ -296,7 +296,7 @@ html[data-theme="dark"] .site-page .theme-picker::before {content: "☼"}
   .home-page .ribbon-feature h2 {font-size: clamp(32px, 4.3vw, 55px); margin-bottom: 20px}
 }
 @media (min-width: 861px) {
-  .home-page .opening-copy h1, .home-page .opening-lead {white-space: nowrap}
+  .home-page .opening-copy h1 {white-space: nowrap}
   .home-page .opening-lead {font-size: clamp(18px, 2.16vw, 27px)}
 }
 .inner-page main {
