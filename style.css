@@ -246,36 +246,36 @@ html[data-theme="dark"] .ribbon-art {background-image:url("images/folded-ribbon-
 }
 @media(max-width:700px) {.event-photos {grid-template-columns:1fr;gap:24px}}
 
-/* Homepage typography and proportions from the approved two-theme layout. */
-.home-page {
+/* Shared Silk and Champagne palette, masthead and page rhythm. */
+.site-page {
   --accent: light-dark(#70401f, #efc995);
   --ink: light-dark(#33263c, #faf4ea);
   --line: light-dark(#c4ac98, #b9a79b);
 }
-.home-page header {width: min(92.4%, 1182px); padding-inline: 0}
-.home-page .identity {gap: 6px}
-.home-page .identity .monogram {width: 80px; height: 44px}
-.home-page .identity .wordmark {font-size: 28px}
-.home-page .site-nav a {color: var(--ink); font: 400 16px/1.3 Georgia, serif}
-.home-page .site-nav a[aria-current] {text-decoration: none}
-.home-page .theme-picker {position: relative; width: 28px; height: 42px}
-.home-page .theme-picker label {display: none}
-.home-page .theme-picker::before {
+.site-page header {width: min(92.4%, 1182px); padding-inline: 0}
+.site-page .identity {gap: 6px}
+.site-page .identity .monogram {width: 80px; height: 44px}
+.site-page .identity .wordmark {font-size: 28px}
+.site-page .site-nav a {color: var(--ink); font: 400 16px/1.3 Georgia, serif}
+.site-page .site-nav a[aria-current] {text-decoration: none}
+.site-page .theme-picker {position: relative; width: 28px; height: 42px}
+.site-page .theme-picker label {display: none}
+.site-page .theme-picker::before {
   content: "☾"; position: absolute; inset: 0; display: grid; place-items: center;
   color: var(--accent); font: 25px/1 Georgia, serif;
 }
-html[data-theme="dark"] .home-page .theme-picker::before {content: "☼"}
-.home-page .theme-picker select {width: 100%; height: 100%; opacity: 0}
-.home-page .theme-picker:focus-within {outline: 2px solid var(--accent)}
+html[data-theme="dark"] .site-page .theme-picker::before {content: "☼"}
+.site-page .theme-picker select {width: 100%; height: 100%; opacity: 0}
+.site-page .theme-picker:focus-within {outline: 2px solid var(--accent)}
 .home-page .ribbon-opening .text-link, .home-page .ribbon-feature .text-link {
   display: inline-block; margin: 0; padding: 0 0 4px; color: var(--accent);
   border-bottom: 1px solid currentColor; text-decoration: none; font: 400 19px/1.3 Georgia, serif;
 }
 .home-page .home-highlights span {color: var(--ink); font: 400 16px/1.35 Georgia, serif}
 @media (min-width: 861px) {
-  .home-page header {height: 67px; padding-block: 0; flex-wrap: nowrap; gap: clamp(12px, 3.5vw, 42px)}
-  .home-page header .site-nav {margin-left: auto; gap: clamp(12px, 2.5vw, 32px)}
-  .home-page header .site-nav a {padding: 8px 4px}
+  .site-page header {height: 67px; padding-block: 0; flex-wrap: nowrap; gap: clamp(12px, 3.5vw, 42px)}
+  .site-page header .site-nav {margin-left: auto; gap: clamp(12px, 2.5vw, 32px)}
+  .site-page header .site-nav a {padding: 8px 4px}
 }
 @media (min-width: 701px) {
   .home-page main {width: min(92.4%, 1182px); padding-inline: 0}
@@ -299,3 +299,25 @@ html[data-theme="dark"] .home-page .theme-picker::before {content: "☼"}
   .home-page .opening-copy h1, .home-page .opening-lead {white-space: nowrap}
   .home-page .opening-lead {font-size: clamp(18px, 2.16vw, 27px)}
 }
+.inner-page main {
+  width: min(92.4%, 1182px);
+  padding-inline: clamp(8px, 2vw, 24px);
+  margin-top: clamp(36px, 5.5vw, 70px);
+  font-family: Georgia, "Times New Roman", serif;
+}
+.inner-page .page-heading h1 {
+  font: 400 clamp(38px, 4.9vw, 63px)/1.08 Georgia, serif;
+  letter-spacing: -.035em;
+  margin-block: 12px 16px;
+}
+.inner-page .page-heading h1 em {font: inherit; color: inherit}
+.inner-page .page-heading p {
+  max-width: 58ch; color: var(--ink);
+  font: 400 clamp(18px, 2.16vw, 25px)/1.45 Georgia, serif;
+}
+.inner-page main :is(h2,h3,h4) {font-family: Georgia, serif; font-weight: 400}
+.inner-page .text-link, .inner-page .back-link {
+  color: var(--accent); text-decoration: underline; text-underline-offset: .3em;
+}
+.inner-page .label {font-family: system-ui, sans-serif}
+.inner-page .about-intro p {max-width: 66ch}
