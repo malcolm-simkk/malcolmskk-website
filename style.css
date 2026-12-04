@@ -196,3 +196,23 @@ header{padding-top:24px;padding-bottom:24px}.site-nav a{border-radius:0}.site-na
 @media(max-width:900px){.project-list{grid-template-columns:minmax(0,1fr)}.project-detail{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.project-gallery{grid-template-columns:minmax(0,1fr)}.project-gallery a{height:auto}.project-gallery img{height:auto;aspect-ratio:4/3}.gallery-tall img{aspect-ratio:3/4;object-position:50% 50%}.project-gallery-trio a:first-child,.project-gallery-trio a:not(:first-child){height:auto}}
 @media(prefers-reduced-motion:reduce){.project-link{transition:none}.project-link:hover{transform:none}}
+
+/* Silk and Champagne ribbon */
+.brand.identity .monogram {width:58px;height:32px;color:var(--accent)}
+.brand.identity .wordmark {font:400 24px/1.1 Georgia,serif;letter-spacing:-.6px}
+.ribbon-opening {grid-template-columns:1.1fr 1fr;gap:3%;padding:clamp(24px,5vw,68px) 0}
+.ribbon-opening h1 {font-size:clamp(40px,5vw,72px);letter-spacing:-.045em;margin:0}
+.ribbon-opening .opening-lead {font:400 clamp(18px,2vw,25px)/1.45 Georgia,serif;margin:20px 0}
+.ribbon-opening .actions {gap:24px}
+.ribbon-art {display:block;width:100%;height:auto;filter:drop-shadow(0 7px 5px rgba(109,78,49,.15))}
+.ribbon-feature {display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:4%;padding:24px 0;border-bottom:1px solid var(--line)}
+.ribbon-feature h2 {font:400 clamp(32px,4.3vw,62px)/1.06 Georgia,serif;letter-spacing:-.035em;margin:0 0 24px}
+.ribbon-feature img {display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 55%}
+.ribbon-opening + .home-highlights {margin-bottom:0;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:700px){
+  .ribbon-opening,.ribbon-feature {grid-template-columns:1fr;gap:22px}
+  .ribbon-art {width:min(70%,260px);justify-self:center}
+  .ribbon-opening + .home-highlights {grid-template-columns:1fr}
+  .home-highlights li + li {border-inline-start:0;border-top:1px solid var(--line)}
+  .ribbon-feature h2 {margin-bottom:12px}
+}
