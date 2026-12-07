@@ -424,3 +424,4 @@ footer:hover .footer-momo .momo-awake {opacity: 1}
   .notfound {grid-template-columns: 1fr; justify-items: start}
   .notfound img {width: 140px}
 }
+.chess-layout.chess-layout-plain {display: block}
