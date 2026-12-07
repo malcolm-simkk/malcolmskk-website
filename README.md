@@ -21,6 +21,8 @@ Personal website for Malcolm Sim, a Network Computing undergraduate at Universit
 
 Web-sized photos live in `images/` (metadata removed, two sizes each for `srcset`). Original photos are kept outside this repository. `images/og-preview.jpg` is the 1200×627 link preview image used by LinkedIn and other sites (Open Graph tags on the homepage).
 
+The collectible-figure portraits (`images/figure-*.webp`: formal on Research, semi-formal on Tutoring and Chess coaching, casual on Projects, overall on Home and About) and Momo the cat mascot (`images/momo-*.webp`: calm, happy, alert, sleepy) have transparent backgrounds. Momo naps on the footer line of every page and wakes up on hover; he also appears on About, Contact and the `404.html` page, which uses root-relative links so it works at any missing path.
+
 ## Run locally
 
 This is a static HTML, CSS and JavaScript site. No installation or build step is required.
