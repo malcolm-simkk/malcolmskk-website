@@ -641,3 +641,18 @@ html[data-theme="dark"] .home-page .ribbon-opening .ribbon-art {
   .home-page .profile-pair .meet-copy {align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}
   .home-page .profile-pair .meet-copy .text-link {margin-top:auto;padding-top:8px}
 }
+
+/* Carry the profile layout through Projects and Teaching. */
+.home-page main .hub-section:has(> .meet-section) {
+  border-top:0;
+  padding-top:0;
+  margin-top:clamp(30px,4vw,56px);
+}
+.home-page main .profile-pair + .projects-teaser {margin-top:0}
+.home-page main .hub-section > .meet-section .meet-copy p {font-family:var(--reading);line-height:1.6}
+.home-page main .hub-section > .meet-section .meet-figure img {aspect-ratio:360/718}
+.home-page main .hub-section > .meet-section .meet-copy .text-link {border-bottom:0}
+@media(min-width:761px) {
+  .home-page main .hub-section > .meet-section .meet-copy {display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+  .home-page main .hub-section > .meet-section .meet-copy p {min-height:3.2em;text-wrap:balance}
+}

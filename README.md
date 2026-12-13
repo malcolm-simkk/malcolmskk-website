@@ -23,7 +23,7 @@ The homepage uses images/silk-wave-light.webp and images/silk-wave-dark.webp. Al
 
 Web-sized photos live in `images/` (metadata removed, two sizes each for `srcset`). Original photos are kept outside this repository. `images/malcolm-sim-portfolio.jpg` is the 1200×627 link preview image used by LinkedIn and other sites (Open Graph tags on the homepage).
 
-The collectible-figure portraits (`images/figure-*.webp`: formal on Home and Research, semi-formal on Tutoring and Chess coaching, casual on Projects, overall on Home and About) and Momo the cat mascot (`images/momo-*.webp`: calm, happy, alert, sleepy) have transparent backgrounds. Momo naps on the footer line of every page and wakes up on hover; he also appears on About, Contact and the `404.html` page, which uses root-relative links so it works at any missing path.
+The collectible-figure portraits (`images/figure-*.webp`: formal on Home and Research, semi-formal on Home, Services, Tutoring and Chess coaching, casual on Home and Projects, overall on Home and About) and Momo the cat mascot (`images/momo-*.webp`: calm, happy, alert, sleepy) have transparent backgrounds. Momo naps on the footer line of every page and wakes up on hover; he also appears on About, Contact and the `404.html` page, which uses root-relative links so it works at any missing path.
 
 ## Run locally
 
