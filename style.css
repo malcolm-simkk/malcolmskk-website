@@ -656,3 +656,18 @@ html[data-theme="dark"] .home-page .ribbon-opening .ribbon-art {
   .home-page main .hub-section > .meet-section .meet-copy {display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
   .home-page main .hub-section > .meet-section .meet-copy p {min-height:3.2em;text-wrap:balance}
 }
+
+/* Home feature rows (Research, Projects, Lessons): one shared rhythm */
+@media(min-width:761px) {
+  .home-page main .meet-section.home-feature {align-items:center}
+  .home-page main .meet-section.home-feature .meet-copy {display:flex;flex-direction:column;align-items:flex-start;justify-content:center;align-self:center;width:100%;max-width:720px}
+  .home-page main .meet-section.home-feature .meet-copy .label {margin:0}
+  .home-page main .meet-section.home-feature .meet-copy h2 {margin:12px 0 0}
+  .home-page main .meet-section.home-feature .meet-copy p {margin:20px 0 0;max-width:64ch;min-height:0;font:400 clamp(16px,1.32vw,19px)/1.6 var(--reading);text-wrap:balance}
+  .home-page main .meet-section.home-feature .meet-copy .text-link {margin:24px 0 0;padding:0;border:0}
+  .home-page main .meet-section.home-feature .meet-figure img {aspect-ratio:360/718}
+}
+@media(max-width:760px) {
+  .home-page main .meet-section.home-feature .meet-copy p {margin:16px 0 0;line-height:1.6;text-wrap:balance}
+  .home-page main .meet-section.home-feature .meet-copy .text-link {margin:20px 0 0}
+}
