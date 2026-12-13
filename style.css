@@ -671,3 +671,21 @@ html[data-theme="dark"] .home-page .ribbon-opening .ribbon-art {
   .home-page main .meet-section.home-feature .meet-copy p {margin:16px 0 0;line-height:1.6;text-wrap:balance}
   .home-page main .meet-section.home-feature .meet-copy .text-link {margin:20px 0 0}
 }
+
+/* Inner page headers (About, Research, Projects, Services, Tutoring, Coaching): one shared size */
+.inner-page .page-heading.has-figure .page-figure img {width:auto;height:100%;max-width:none}
+@media(min-width:861px) {
+  .inner-page .page-heading.has-figure {grid-template-columns:minmax(0,1fr) 200px;column-gap:clamp(28px,6vw,88px);align-items:center;min-height:400px;padding:0;margin:0 0 clamp(30px,4vw,60px)}
+  .inner-page .page-heading.has-figure .page-heading-copy {position:relative;align-self:center;max-width:720px;padding:0;margin:0}
+  .inner-page .page-heading.has-figure .page-heading-copy > .text-link {position:absolute;left:0;top:calc(100% + 18px);margin:0}
+  .inner-page .page-heading.has-figure .page-figure,
+  .inner-page .page-heading.has-figure .page-figure:has(img[src*="overall"]) {width:200px;height:400px;margin:0 clamp(0px,4vw,56px) 0 0;display:flex;align-items:flex-end;justify-content:center}
+}
+@media(min-width:601px) and (max-width:860px) {
+  .inner-page .page-heading.has-figure .page-figure,
+  .inner-page .page-heading.has-figure .page-figure:has(img[src*="overall"]) {width:clamp(110px,22vw,150px);height:clamp(220px,44vw,300px);display:flex;align-items:flex-end;justify-content:center}
+}
+@media(max-width:600px) {
+  .inner-page .page-heading.has-figure .page-figure,
+  .inner-page .page-heading.has-figure .page-figure:has(img[src*="overall"]) {width:clamp(70px,20vw,88px);height:clamp(140px,40vw,176px);display:flex;align-items:flex-end;justify-content:center}
+}
