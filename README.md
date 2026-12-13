@@ -6,7 +6,7 @@ Personal website for Malcolm Sim, a Network Computing undergraduate at Universit
 
 ## Pages
 
-- Home: introduction, highlights, research, projects and lessons overview
+- Home: Silk & Champagne introduction, highlights, featured project, research and lessons
 - About: education, interests and experience
 - Services: mathematics tutoring and chess coaching
 - Tutoring: school, pre-university and Competitive Mathematics (including Kangaroo Math and IMONST)
