@@ -12,14 +12,16 @@ Personal website for Malcolm Sim, a Network Computing undergraduate at Universit
 - Tutoring: school, pre-university and Competitive Mathematics (including Kangaroo Math and IMONST)
 - Coaching: chess coaching and playing/coaching experience
 - Research: wireless networks, traditional cryptography and post-quantum cryptography
-- Projects: clean, clickable cards for each project and hackathon, newest first
+- Projects: photo links to projects and hackathons, newest first
 - Project pages (sarawak-earth-detectives.html, startupbuddy.html, guardagent.html): photos, full description, tools and links for each project
 - Contact: public contact details and social profiles
 - Guided enquiry: prepares a tutoring or coaching message locally and opens Malcolm’s WhatsApp chat with the message prefilled
 
 ## Images
 
-Web-sized photos live in `images/` (metadata removed, two sizes each for `srcset`). Original photos are kept outside this repository. `images/og-preview.jpg` is the 1200×627 link preview image used by LinkedIn and other sites (Open Graph tags on the homepage).
+The homepage uses images/silk-wave-light.webp and images/silk-wave-dark.webp. All pages share Silk & Champagne typography, links, buttons and device, light and dark themes.
+
+Web-sized photos live in `images/` (metadata removed, two sizes each for `srcset`). Original photos are kept outside this repository. `images/malcolm-sim-portfolio.jpg` is the 1200×627 link preview image used by LinkedIn and other sites (Open Graph tags on the homepage).
 
 The collectible-figure portraits (`images/figure-*.webp`: formal on Research, semi-formal on Tutoring and Chess coaching, casual on Projects, overall on Home and About) and Momo the cat mascot (`images/momo-*.webp`: calm, happy, alert, sleepy) have transparent backgrounds. Momo naps on the footer line of every page and wakes up on hover; he also appears on About, Contact and the `404.html` page, which uses root-relative links so it works at any missing path.
 

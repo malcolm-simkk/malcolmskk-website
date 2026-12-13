@@ -497,3 +497,114 @@ html[data-theme="dark"] .home-page .ribbon-opening .ribbon-art {
   .home-page .ribbon-opening .ribbon-art {width:105%;justify-self:start}
   .home-page .ribbon-opening + .home-highlights {padding:1rem 0 2rem}
 }
+
+/* Shared Silk & Champagne layout */
+.site-page {
+  --reading: "Segoe UI", system-ui, sans-serif;
+  --fine-rule: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+.site-page header, .site-page footer { width:min(92%,1410px); max-width:none }
+.site-page header .site-nav a {color:var(--ink);transition:text-decoration-color .2s ease}
+.site-page header .site-nav a:is(:hover,[aria-current="page"]) {color:var(--accent)}
+.site-page footer {border-color:var(--fine-rule)}
+.site-page footer .footer-links {display:flex;flex-wrap:wrap;gap:12px 24px}
+.site-page .footer-links a {font:400 15px/1.6 var(--reading)}
+.site-page .footer-links a:hover {color:var(--accent)}
+.site-page .footer-name {font:400 23px/1.2 Georgia,serif}
+.site-page :is(a, select, input, textarea):focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+.inner-page main {
+  width:min(92%,1410px);max-width:none;padding-inline:clamp(10px,1.5vw,22px);
+  margin-top:clamp(30px,4vw,62px);font:400 16px/1.65 var(--reading)
+}
+.inner-page .page-heading {max-width: 960px;margin-bottom:clamp(30px,4vw,60px)}
+.inner-page :is(.page-heading,.contact-page,.notfound) h1 {
+  font:400 clamp(38px,5.8vw,88px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:14px 0 20px
+}
+.inner-page main h1 em,.site-page .closing-note h2 em {font-style:italic;color:var(--accent)}
+.inner-page .page-heading p:not(.project-badge),.inner-page .contact-page>div:first-child>p,.inner-page .notfound p {
+  font:400 clamp(17px,1.55vw,23px)/1.45 var(--reading);color:var(--ink);max-width:52ch;text-wrap:pretty
+}
+.site-page main :is(.label,.contact-type,.pager-label) {
+  font:600 12px/1.5 var(--reading);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)
+}
+.site-page :is(.section-heading,.closing-note,.project-detail-main,.about-intro,.research-note) h2 {
+  font:400 clamp(30px,3.4vw,50px)/1.1 Georgia,serif;letter-spacing:-.035em;text-wrap:balance
+}
+.site-page :is(.hub-section,.experience-panel,.closing-note,.research-note,.interest-list article,.subject-card,.project-detail,.project-pager,.contact-row,.enquiry-bar,.meet-section,.momo-section) {border-color:var(--fine-rule)}
+.site-page :is(.hub-section,.experience-panel,.about-intro,.project-detail,.interest-list,.chess-layout,.enquiry-bar,.research-note,.meet-copy,.closing-note,.guided-enquiry) p:not(.label,.project-event,.project-kind,.education-university,.project-result-line,.home-project-result,.enquiry-help,.enquiry-privacy) {
+  font-family:var(--reading);line-height:1.65;text-wrap:pretty
+}
+.site-page :is(.service-category,.experience-panel,.subject-card,.interest-list article,.project-card,.enquiry-preview,.about-paths a,.getting-started article) {
+  background:transparent;box-shadow:none;border-radius:0
+}
+.site-page main .button:not(.category-cta) {
+  display:inline-flex;align-items:center;justify-content:center;gap:.65em;min-height:44px;
+  padding:.68em 1.45em;border:1px solid var(--fine-rule);border-radius:50px;
+  font:500 clamp(15px,1.18vw,18px)/1.35 var(--reading);color:var(--ink);background:transparent;text-decoration:none
+}
+.site-page main .button.primary {
+  color:#211927;background:linear-gradient(165deg,#ffe8b9,#d8a866 80%,#f4d197);border:1px solid transparent
+}
+.site-page main .button:hover {border-color:var(--accent);filter:brightness(1.05)}
+.inner-page main :is(.text-link,.back-link),.site-page main .project-more,.home-page :is(.hub-section,.meet-section,.research-note) .text-link {
+  color:var(--ink);font:500 16px/1.5 var(--reading);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.34em
+}
+.inner-page main .back-link {display:inline-block;font-size:14px;margin-bottom:26px}
+.site-page main :is(.text-link,.back-link,.contact-value):hover {color:var(--accent)}
+.site-page .project-grid {gap:clamp(24px,3vw,48px)}
+.site-page .project-grid .project-card {padding:22px 0 8px;border:0;border-top:1px solid var(--fine-rule);display:flex;flex-direction:column;align-items:flex-start}
+.site-page .project-list .project-card {padding-top:0;border-top:0}
+.site-page .project-cover {width:100%;height:auto;aspect-ratio:1.65;object-fit:cover;margin-bottom:22px}
+.site-page .project-card :is(h2,h3) {font:400 clamp(27px,2.5vw,38px)/1.1 Georgia,serif;letter-spacing:-.035em}
+.site-page .project-card:hover :is(h2,h3) {color:var(--accent)}
+.site-page .project-card .project-event {font-family:var(--reading);color:var(--muted)}
+.site-page .project-card .project-more {margin-top:auto}
+.inner-page .project-heading .project-badge {display:block;border:0;border-left:2px solid var(--accent);border-radius:0;padding:4px 16px;font:500 16px/1.55 var(--reading);color:var(--ink)}
+.inner-page .project-gallery a,.inner-page .event-photos a,.inner-page .event-photos img {border:0;border-radius:0}
+.inner-page :is(.project-gallery,.event-photos) figcaption {font:400 14px/1.6 var(--reading)}
+.inner-page .project-detail .level-tag,.site-page .level-tags .level-tag {padding:5px 13px;border:1px solid var(--fine-rule);border-radius:40px;font:400 14px/1.4 var(--reading)}
+.site-page .level-tags {gap:8px;flex-wrap:wrap}
+.site-page .service-category {border-top:1px solid var(--accent)}
+.site-page .service-category h3,.inner-page .subject-card h2,.inner-page .interest-list h3 {font:400 clamp(26px,2.45vw,36px)/1.15 Georgia,serif;letter-spacing:-.025em}
+.site-page .service-category .category-cta {border-color:var(--fine-rule);font:500 16px/1.4 var(--reading)}
+.inner-page .contact-value {font:500 clamp(15px,1.25vw,19px)/1.45 var(--reading);overflow-wrap:anywhere}
+.inner-page .contact-row {padding-block:20px;gap:10px}
+.inner-page .enquiry-preview {border:1px solid var(--fine-rule);border-radius:12px;padding:clamp(18px,2.5vw,36px)}
+.inner-page .guided-enquiry :is(input,textarea,select) {font:400 16px/1.5 var(--reading);border:1px solid var(--fine-rule);background:color-mix(in srgb,var(--ink) 4%,transparent);color:var(--ink);border-radius:8px}
+.inner-page .guided-enquiry option {background:light-dark(#f8f4ed,#211d28);color:var(--ink)}
+.inner-page .enquiry-field label {font:500 16px/1.45 var(--reading)}
+@media(min-width:901px) {
+  .inner-page .project-page:has(.project-gallery-single) {display:grid;grid-template-columns:1.45fr 1fr;column-gap:6%}
+  .inner-page .project-page:has(.project-gallery-single)>* {grid-column:1/-1}
+  .inner-page .project-page:has(.project-gallery-single) .project-heading {grid-column:1;align-self:center;margin:0}
+  .inner-page .project-page:has(.project-gallery-single) h1 {font-size:clamp(45px,5.35vw,80px)}
+  .inner-page .project-page .project-gallery-single {grid-column:2;justify-content:center;margin:0}
+}
+@media(max-width:860px) {
+  .inner-page .page-heading.has-figure {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}
+  .inner-page .page-heading.has-figure .page-figure {margin:0;width:clamp(92px,21vw,148px)}
+  .site-page .project-grid {grid-template-columns:1fr}
+  .site-page .project-card .project-cover {aspect-ratio:2}
+}
+@media(max-width:600px) {
+  .site-page header .site-nav {display:flex;justify-content:space-between;gap:0;width:100%}
+  .site-page header .site-nav a {font-size:clamp(12px,3.75vw,16px);padding-inline:0}
+  .inner-page .page-heading.has-figure {display:block;position:relative}
+  .inner-page .page-heading.has-figure .page-figure {float:right;width:clamp(68px,19vw,90px);margin:0 0 8px 6px}
+  .inner-page .page-heading.has-figure h1 {font-size:clamp(29px,8.7vw,46px)}
+  .inner-page .page-heading.has-figure p {clear:both}
+  .inner-page .project-heading h1 {font-size:clamp(33px,10vw,52px)}
+  .site-page footer .footer-links {gap:10px 16px}
+  .site-page footer .footer-links a {font-size:14px}
+  .inner-page .contact-row {align-items:flex-start;flex-direction:column;gap:4px}
+}
+.inner-page .project-gallery-single a, .inner-page .project-gallery-single img {height:auto;aspect-ratio:auto}
+.site-page {--muted:light-dark(#64586a,#d4c8d2)}
+.site-page .project-list .project-card:last-child .project-cover {object-position:50% 65%}
+@media(max-width:860px) {
+  .inner-page .page-heading.has-figure .page-figure:has(img[src*="overall"]) {width:clamp(68px,19vw,145px)}
+}
+@media(max-width:600px) {
+  .inner-page .page-heading.has-figure .page-figure:has(img[src*="overall"]) {width:clamp(62px,17vw,85px)}
+  .inner-page .page-heading.has-figure .label {font-size:11px;letter-spacing:.11em}
+}
