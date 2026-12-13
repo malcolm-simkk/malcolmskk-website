@@ -553,8 +553,7 @@ html[data-theme="dark"] .home-page .ribbon-opening .ribbon-art {
 .site-page main :is(.text-link,.back-link,.contact-value):hover {color:var(--accent)}
 .site-page .project-grid {gap:clamp(24px,3vw,48px)}
 .site-page .project-grid .project-card {padding:22px 0 8px;border:0;border-top:1px solid var(--fine-rule);display:flex;flex-direction:column;align-items:flex-start}
-.site-page .project-list .project-card {padding-top:0;border-top:0}
-.site-page .project-cover {width:100%;height:auto;aspect-ratio:1.65;object-fit:cover;margin-bottom:22px}
+.site-page .project-list .project-card {border-top:1px solid var(--fine-rule)}
 .site-page .project-card :is(h2,h3) {font:400 clamp(27px,2.5vw,38px)/1.1 Georgia,serif;letter-spacing:-.035em}
 .site-page .project-card:hover :is(h2,h3) {color:var(--accent)}
 .site-page .project-card .project-event {font-family:var(--reading);color:var(--muted)}
@@ -584,7 +583,6 @@ html[data-theme="dark"] .home-page .ribbon-opening .ribbon-art {
   .inner-page .page-heading.has-figure {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}
   .inner-page .page-heading.has-figure .page-figure {margin:0;width:clamp(92px,21vw,148px)}
   .site-page .project-grid {grid-template-columns:1fr}
-  .site-page .project-card .project-cover {aspect-ratio:2}
 }
 @media(max-width:600px) {
   .site-page header .site-nav {display:flex;justify-content:space-between;gap:0;width:100%}
@@ -600,11 +598,46 @@ html[data-theme="dark"] .home-page .ribbon-opening .ribbon-art {
 }
 .inner-page .project-gallery-single a, .inner-page .project-gallery-single img {height:auto;aspect-ratio:auto}
 .site-page {--muted:light-dark(#64586a,#d4c8d2)}
-.site-page .project-list .project-card:last-child .project-cover {object-position:50% 65%}
 @media(max-width:860px) {
   .inner-page .page-heading.has-figure .page-figure:has(img[src*="overall"]) {width:clamp(68px,19vw,145px)}
 }
 @media(max-width:600px) {
   .inner-page .page-heading.has-figure .page-figure:has(img[src*="overall"]) {width:clamp(62px,17vw,85px)}
   .inner-page .page-heading.has-figure .label {font-size:11px;letter-spacing:.11em}
+}
+
+/* Matched introductions and project rows */
+.home-page main .meet-section {
+  display:grid;grid-template-columns:30% minmax(0,1fr);align-items:center;
+  gap:6%;padding:clamp(32px,3.8vw,56px) 6%;margin:0;border-top:1px solid var(--fine-rule)
+}
+.home-page main .meet-figure {width:auto;justify-self:center}
+.home-page main .meet-figure img {width:auto;height:clamp(290px,27vw,380px);max-width:100%;object-fit:contain}
+.home-page main .meet-copy {width:100%;max-width:720px}
+.home-page main .meet-copy h2 {font:400 clamp(36px,3.8vw,54px)/1.06 Georgia,serif;letter-spacing:-.035em;margin:12px 0 20px}
+.home-page main .meet-copy em {font-style:italic;color:var(--accent)}
+.home-page main .meet-copy p {max-width:64ch;color:var(--ink);font:400 clamp(16px,1.32vw,19px)/1.6 var(--reading);margin:0 0 14px}
+.home-page main .meet-copy .text-link {display:inline-block;margin:8px 0 0;border:0;padding:0}
+.home-page main .projects-teaser {margin-top:0}
+.site-page main .project-link:hover {transform:none}
+@media(min-width:861px) {
+  .site-page .project-grid .project-card {display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:0;align-items:start;justify-items:start}
+  .site-page .project-grid {row-gap:0}
+  .site-page .project-grid .project-card .project-more {grid-row:6}
+  .site-page .project-grid .project-card :is(.project-result-line,.home-project-result) {grid-row:5}
+}
+@media(max-width:760px) {
+  .home-page main .meet-section {grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:30px 0}
+  .home-page main .meet-figure {grid-column:2;grid-row:1/3;align-self:center}
+  .home-page main .meet-figure img {height:clamp(118px,31vw,165px)}
+  .home-page main .meet-copy {display:contents}
+  .home-page main .meet-copy .label {grid-column:1;align-self:end}
+  .home-page main .meet-copy h2 {grid-column:1;align-self:start;font-size:clamp(24px,6.6vw,36px);margin:8px 0 0}
+  .home-page main .meet-copy p,.home-page main .meet-copy .text-link {grid-column:1/-1;justify-self:start}
+  .home-page main .meet-copy p:first-of-type {margin-top:16px}
+}
+@media(min-width:761px) {
+  .profile-pair {display:grid;grid-auto-rows:1fr}
+  .home-page .profile-pair .meet-copy {align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}
+  .home-page .profile-pair .meet-copy .text-link {margin-top:auto;padding-top:8px}
 }
