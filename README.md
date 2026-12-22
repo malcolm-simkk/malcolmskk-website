@@ -25,6 +25,8 @@ Web-sized photos live in `images/` (metadata removed, two sizes each for `srcset
 
 The collectible-figure portraits (`images/figure-*.webp`: formal on Home and Research, semi-formal on Home, Services, Tutoring and Chess coaching, casual on Home and Projects, overall on Home and About) and Momo the cat mascot (`images/momo-*.webp`: calm, happy, alert, sleepy) have transparent backgrounds. Momo naps on the footer line of every page and wakes up on hover; he also appears on About, Contact and the `404.html` page, which uses root-relative links so it works at any missing path.
 
+The site icon is the 3D gold ribbon on dark plum: `images/apple-touch-icon.png` and `images/site-icon-{192,512}.png` (listed in `site.webmanifest`), with tighter, brighter crops for browser tabs (`images/site-icon-{16,32,48,96}.png`).
+
 ## Run locally
 
 This is a static HTML, CSS and JavaScript site. No installation or build step is required.
